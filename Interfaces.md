@@ -16,9 +16,9 @@ The Kura payload is a set of metrics corresponding to the different values being
 
 Depending on the sensor effectively being used, different metrics might be collected. At a minimum, it is expected that the following metrics will be reported:
 
-* "Humidity" - humidity level (float: 0-100)
-* "Light" - light level in lx (float)
-* "Ambient" - temperature in C (float)
+* "**Humidity**" - humidity level (float: 0-100)
+* "**Light**" - light level in lx (float)
+* "**Ambient**" - temperature in C (float)
 
 The topic XXX
 
