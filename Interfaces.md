@@ -1,4 +1,6 @@
-The Asset Tracking Management testbed can be extended in several 
+
+
+The Asset Tracking Management testbed can be extended in several ways. This page aims at listing the different interfaces in place.
 
 # List of interfaces
 
@@ -6,7 +8,19 @@ The Asset Tracking Management testbed can be extended in several
 
 ### TI SensorTag
 
-Out of the box, any TI SensorTag sensor(s) in proximity of a Kura gateway running the "com.redhat.iot.demo.package" app and with BLE enabled, will be collecting values and uploading them to the Kapua/EDC cloud backend. Values reported to the cloud are: humidity, light, and ambient temperature (see "[Interface to the cloud](#interface-to-the-cloud)" section below).
+Out of the box, any TI SensorTag sensor(s) in proximity of an Eclipse Kura gateway running the "com.redhat.iot.demo.package" app and with BLE enabled, will be collecting values and uploading them to the Kapua/EDC cloud backend. Values reported to the cloud are: humidity, light, and ambient temperature (see "[Interface to the cloud](#interface-to-the-cloud)" section below).
+
+### Additional sensors
+
+In order to add support for other kind of shipment sensors to the testbed, one will need to develop a Kura plug-in that interfaces with the sensor on one hand, and publishes data using the Kura CloudService on the other.
+
+Depending on the sensor technology, different protocols might be considered. Below is a quick reference of the protocols supported in Kura and associated API and documentation/examples:
+
+* Bluetooth Smart / BLE: [API](http://download.eclipse.org/kura/docs/api/2.1.0/apidocs/org/eclipse/kura/bluetooth/package-summary.html), [sample code](https://github.com/eclipse/kura/tree/develop/kura/examples/org.eclipse.kura.example.ble.tisensortag).
+* SPI, I2C, GPIO: through the [Device I/O API](http://docs.oracle.com/javame/8.0/api/dio/api/index.html)
+* CAN-bus: [API](http://download.eclipse.org/kura/docs/api/2.1.0/apidocs/org/eclipse/kura/protocol/can/package-summary.html)
+* OPC-UA: <tbc>
+* Modbus: [API](http://download.eclipse.org/kura/docs/api/2.1.0/apidocs/org/eclipse/kura/protocol/modbus/package-summary.html), [sample code](https://github.com/eclipse/kura/tree/develop/kura/examples/org.eclipse.kura.demo.modbus)
 
 ## Interface to the cloud
 
