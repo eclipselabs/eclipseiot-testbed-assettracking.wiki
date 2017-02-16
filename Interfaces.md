@@ -4,10 +4,9 @@ The Asset Tracking Management testbed can be extended in several
 
 ## Sensors
 
-Currently, the following sensors are supported:
+### TI SensorTag
 
-* TI SensorTag
-* 
+Out of the box, any TI SensorTag sensor(s) in proximity of a Kura gateway running the "com.redhat.iot.demo.package" app and with BLE enabled, will be collecting values and uploading them to the Kapua/EDC cloud backend. Values reported to the cloud are: humidity, light, and ambient temperature (see "[Interface to the cloud](#interface-to-the-cloud)" section below).
 
 ## Interface to the cloud
 
