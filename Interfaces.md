@@ -41,9 +41,13 @@ The topic where data is being published should be of the form:
 * Device ID: The ID of the device/gateway that is publishing the data, ex. `john-raspberry-pi`
 * Asset ID: The UUID (e.g MAC address) of the asset being tracked, ex. `B0:B4:48:00:00:09`
 
+*If you are interested in joining the Testbed and connecting your own solution, please contact benjamin@eclipse.org to get the credentials you will need for publishing to the cloud backend used by the sandbox.*
+
 ## Consuming data from the cloud
 
 Data uploaded from the field is made available through EDC's (Everyware Device Cloud, a commercial solution built on top of Eclipse Kapua) "Message" and "Streams" API. 
 Documentation of the API: 
 * https://api-sandbox.everyware-cloud.com/docs/resource_Messages.html#path__messages_searchByTopic.html
 * https://api-sandbox.everyware-cloud.com/docs/resource_Streams.html
+
+*If you are interested in joining the Testbed and connecting your own solution, please contact benjamin@eclipse.org to get the credentials you will need for using the message and streaming API*
