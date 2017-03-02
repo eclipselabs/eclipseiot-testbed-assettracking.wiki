@@ -35,11 +35,11 @@ Depending on the sensor effectively being used, different metrics might be colle
 
 The topic where data is being published should be of the form:
 
-'''{accountName}/{deviceId}/demo-kit/assets/{asset-id}'''
+`{accountName}/{deviceId}/demo-kit/assets/{asset-id}`
 
-* Account name: '''eclipse'''
-* Device ID: The ID of the device/gateway that is publishing the data, ex. '''john-raspberry-pi'''
-* Asset ID: The UUID (e.g MAC address) of the asset being tracked, ex. '''B0:B4:48:00:00:09'''
+* Account name: `eclipse`
+* Device ID: The ID of the device/gateway that is publishing the data, ex. `john-raspberry-pi`
+* Asset ID: The UUID (e.g MAC address) of the asset being tracked, ex. `B0:B4:48:00:00:09`
 
 ## Consuming data from the cloud
 
