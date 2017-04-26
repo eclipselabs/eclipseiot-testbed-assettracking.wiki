@@ -45,9 +45,6 @@ The topic where data is being published should be of the form:
 
 ## Consuming data from the cloud
 
-Data uploaded from the field is made available through EDC's (Everyware Device Cloud, a commercial solution built on top of Eclipse Kapua) "Message" and "Streams" API. 
-Documentation of the API: 
-* https://api-sandbox.everyware-cloud.com/docs/resource_Messages.html#path__messages_searchByTopic.html
-* https://api-sandbox.everyware-cloud.com/docs/resource_Streams.html
+Data uploaded from the gateways is made available through Eclipse Kapua's REST API, as well as directly by the MQ broker in case one wants to access raw streaming data. More information on the REST API can be found in the [Eclipse Kapua user guide](http://download.eclipse.org/kapua/docs/develop/user-manual/en/rest.html).
 
-*If you are interested in joining the Testbed and connecting your own solution, please contact benjamin@eclipse.org to get the credentials you will need for using the message and streaming API*
+*If you are interested in joining the Testbed and connecting your own solution to the publicly hosted version of the testbed, please contact benjamin@eclipse.org to get the credentials you will need for using the message and streaming API*
